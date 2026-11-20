@@ -1,7 +1,18 @@
 {
   "domain": "steadywinstech.com",
-  "subdomains": ["@", "www"],
+  "subdomains": [
+    "@",
+    "www"
+  ],
   "registrar": "hostinger",
-  "github": { "repo": "avoajaugochukwu/steadywinstech" },
-  "cloudflare": { "workerName": "steadywinstech-com" }
+  "github": {
+    "repo": "avoajaugochukwu/steadywinstech"
+  },
+  "cloudflare": {
+    "workerName": "steadywinstech-com",
+    "scriptTag": "3b5c098cda6442718a60e4ede6933e70",
+    "triggerUuid": "4fa390a7-9fac-414b-a3cf-7da5bc9d8ce7",
+    "workersDev": "steadywinstech-com.avoajacharles.workers.dev",
+    "releaseHook": true
+  }
 }
