@@ -1,0 +1,7 @@
+{
+  "domain": "steadywinstech.com",
+  "subdomains": ["@", "www"],
+  "registrar": "hostinger",
+  "github": { "repo": "avoajaugochukwu/steadywinstech" },
+  "cloudflare": { "workerName": "steadywinstech-com" }
+}
