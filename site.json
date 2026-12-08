@@ -14,5 +14,7 @@
     "triggerUuid": "4fa390a7-9fac-414b-a3cf-7da5bc9d8ce7",
     "workersDev": "steadywinstech-com.avoajacharles.workers.dev",
     "releaseHook": true
-  }
+  },
+  "cadence": "off",
+  "cadenceNote": "one-page company brand site, no content to grow"
 }
