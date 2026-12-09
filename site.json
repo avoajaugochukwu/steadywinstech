@@ -4,7 +4,7 @@
     "@",
     "www"
   ],
-  "registrar": "hostinger",
+  "registrar": "porkbun",
   "github": {
     "repo": "avoajaugochukwu/steadywinstech"
   },
@@ -16,5 +16,10 @@
     "releaseHook": true
   },
   "cadence": "off",
-  "cadenceNote": "one-page company brand site, no content to grow"
+  "cadenceNote": "one-page company brand site, no content to grow",
+  "email": {
+    "forward": {
+      "hello": "avoajacharles@gmail.com"
+    }
+  }
 }
