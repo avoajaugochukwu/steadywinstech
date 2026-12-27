@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { EmailLink } from "@/components/email-link";
 import { EGG_TIMER_APP_STORE_URL } from "@/lib/site";
 
@@ -222,7 +223,15 @@ export default function Home() {
           <p className="font-mono text-xs tracking-[0.15em] text-paper/60">
             © 2026 STEADY WINS TECHNOLOGIES CORPORATION
           </p>
-          <EmailLink className="font-mono text-xs tracking-[0.05em] text-paper/80 hover:text-signal" />
+          <nav aria-label="Footer" className="flex flex-wrap gap-6 font-mono text-xs tracking-[0.05em] text-paper/80">
+            <EmailLink className="hover:text-signal" />
+            <Link href="/privacy" className="hover:text-signal">
+              Privacy
+            </Link>
+            <Link href="/terms" className="hover:text-signal">
+              Terms
+            </Link>
+          </nav>
         </div>
       </footer>
     </div>
