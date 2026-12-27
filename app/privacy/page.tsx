@@ -16,11 +16,11 @@ export default function Page() {
       <h2>What this site collects</h2>
       <p>There are no accounts, forms, ads or cookies on this site. Two things happen when you visit:</p>
       <ul>
-        <li><strong>Page requests.</strong> Our host, Cloudflare, handles your IP address, browser details and the page you asked for. This delivers the site, blocks attacks and lets us fix errors. Request logs are kept for a short time, then deleted.</li>
+        <li><strong>Page requests.</strong> Our host, Cloudflare, handles your IP address, browser details and the page you asked for. This delivers the site, blocks attacks and lets us fix errors. Cloudflare keeps request logs for a limited time under its own privacy policy.</li>
         <li><strong>Visit counts.</strong> Cloudflare Web Analytics tells us how many people visit, which pages they open, which site they came from, their country, and their browser and device type. It uses no cookies and does not follow you to other sites.</li>
       </ul>
       <h2>If you email us</h2>
-      <p>We get your email address and what you write. We use it to answer you. We keep it as long as we need to help you, and never longer than 24 months.</p>
+      <p>We get your email address and what you write. We use it to answer you. We keep it as long as we need to help you and to keep a record of what we said. Ask and we will delete it.</p>
       <h2>Our apps</h2>
       <p>This page covers this website. The privacy details for each app are on its App Store page. Egg Timer collects no data.</p>
       <h2>Who handles data for us</h2>
