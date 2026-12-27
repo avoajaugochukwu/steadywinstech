@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { EmailLink } from "@/components/email-link";
+import { EGG_TIMER_APP_STORE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -31,7 +33,7 @@ export default function Home() {
               STUDIO
             </a>
             <a
-              href="#"
+              href={EGG_TIMER_APP_STORE_URL}
               className="bg-cobalt px-4 py-2 font-mono text-xs font-bold tracking-[0.15em] text-paper transition-colors hover:bg-deep"
             >
               GET THE APP
@@ -59,7 +61,7 @@ export default function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <a
-                href="#"
+                href={EGG_TIMER_APP_STORE_URL}
                 className="bg-signal px-6 py-3 font-mono text-sm font-bold tracking-[0.15em] text-ink transition-opacity hover:opacity-90"
               >
                 GET EGG TIMER
@@ -160,16 +162,10 @@ export default function Home() {
                 </p>
                 <div className="mt-6 flex flex-wrap gap-4">
                   <a
-                    href="#"
+                    href={EGG_TIMER_APP_STORE_URL}
                     className="border border-ink px-5 py-2 font-mono text-xs font-bold tracking-[0.15em] text-ink transition-colors hover:border-cobalt hover:bg-cobalt hover:text-paper"
                   >
                     APP STORE
-                  </a>
-                  <a
-                    href="#"
-                    className="border border-ink px-5 py-2 font-mono text-xs font-bold tracking-[0.15em] text-ink transition-colors hover:border-cobalt hover:bg-cobalt hover:text-paper"
-                  >
-                    GOOGLE PLAY
                   </a>
                 </div>
               </article>
@@ -193,7 +189,7 @@ export default function Home() {
                   controls, nothing to configure.
                 </p>
                 <p className="mt-6 font-mono text-xs tracking-[0.15em] text-ink/60">
-                  SHIPPING — Q3 2026
+                  COMING SOON
                 </p>
               </article>
             </div>
@@ -207,7 +203,7 @@ export default function Home() {
               Start with one good app.
             </h2>
             <a
-              href="#"
+              href={EGG_TIMER_APP_STORE_URL}
               className="mt-8 bg-signal px-6 py-3 font-mono text-sm font-bold tracking-[0.15em] text-ink transition-opacity hover:opacity-90"
             >
               GET EGG TIMER
@@ -226,17 +222,7 @@ export default function Home() {
           <p className="font-mono text-xs tracking-[0.15em] text-paper/60">
             © 2026 STEADY WINS TECHNOLOGIES CORPORATION
           </p>
-          <nav className="flex gap-6 font-mono text-xs tracking-[0.15em] text-paper/80">
-            <a href="#" className="hover:text-signal">
-              Contact
-            </a>
-            <a href="#" className="hover:text-signal">
-              Privacy
-            </a>
-            <a href="#" className="hover:text-signal">
-              Terms
-            </a>
-          </nav>
+          <EmailLink className="font-mono text-xs tracking-[0.05em] text-paper/80 hover:text-signal" />
         </div>
       </footer>
     </div>
