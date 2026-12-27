@@ -1,3 +1,9 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-paper text-ink">
@@ -137,7 +143,7 @@ export default function Home() {
               {/* Egg Timer — LIVE */}
               <article className="border border-l-4 border-ink/15 border-l-cobalt bg-paper p-8">
                 <div className="flex items-start justify-between">
-                  <span className="font-mono text-3xl font-bold text-ink/30">
+                  <span className="font-mono text-3xl font-bold text-ink/50">
                     01
                   </span>
                   <span className="inline-flex items-center gap-2 border border-ink/15 px-3 py-1 font-mono text-xs tracking-[0.15em] text-ink">
@@ -171,7 +177,7 @@ export default function Home() {
               {/* White Noise — SOON */}
               <article className="border border-ink/15 bg-paper p-8">
                 <div className="flex items-start justify-between">
-                  <span className="font-mono text-3xl font-bold text-ink/30">
+                  <span className="font-mono text-3xl font-bold text-ink/50">
                     02
                   </span>
                   <span className="inline-flex items-center gap-2 border border-ink/30 px-3 py-1 font-mono text-xs tracking-[0.15em] text-ink/60">

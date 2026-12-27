@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Inter, Space_Mono } from "next/font/google";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-display",
@@ -20,10 +21,21 @@ const spaceMono = Space_Mono({
   weight: ["400", "700"],
 });
 
+const title = "Steady Wins Technologies — Apps that hold steady";
+const description =
+  "A small studio building simple, single-purpose mobile apps. Egg Timer is live; White Noise is coming.";
+
 export const metadata: Metadata = {
-  title: "Steady Wins Technologies — Apps that hold steady",
-  description:
-    "A small studio building simple, single-purpose mobile apps. Egg Timer is live; White Noise is coming.",
+  metadataBase: new URL(SITE_URL),
+  title,
+  description,
+  openGraph: {
+    title,
+    description,
+    url: SITE_URL,
+    siteName: "Steady Wins Technologies",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
