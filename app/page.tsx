@@ -13,13 +13,13 @@ export default function Home() {
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-ink/10 bg-paper">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
-          <a
-            href="#"
+          <Link
+            href="/"
             className="flex items-center gap-2 font-mono text-sm font-bold tracking-[0.15em] text-ink"
           >
             <span className="inline-block h-3 w-3 bg-signal" aria-hidden="true" />
             STEADY WINS®
-          </a>
+          </Link>
           <nav className="flex items-center gap-6">
             <a
               href="#catalog"
